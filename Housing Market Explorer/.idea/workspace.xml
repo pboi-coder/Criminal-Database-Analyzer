@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="76f23c14-955d-4e33-a43a-51adce9be808" name="Changes" comment="Removing useless files">
+      <changelist_data name="ManInTheMiddle" email="theparamsharma@gmail.com" automatic="false" />
+      <change afterPath="$PROJECT_DIR$/../Criminal Database Analyzer/Readme.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Criminal Database Analyzer/Criminal Database Processor.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Criminal Database Analyzer/Criminal Database Processor.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;pboi-coder&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/pboi-coder/Criminal-Database-Analyzer&quot;,
+    &quot;accountId&quot;: &quot;9e9d7c96-41ee-4b0b-8a64-ec1d25487e6b&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3FaGl1QgSiOrxPLfu4dw0y1h9Gt" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Canadian Housing Market Explorer.executor&quot;: &quot;Run&quot;,
+    &quot;Python.Criminal Database Processor.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/ManInTheMiddle/PyCharmMiscProject/Criminal Database Analyzer&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\ManInTheMiddle\PyCharmMiscProject\Criminal Database Analyzer" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.Criminal Database Processor">
+    <configuration name="Canadian Housing Market Explorer" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Housing Market Explorer" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Canadian Housing Market Explorer.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Criminal Database Processor" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Housing Market Explorer" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../Criminal Database Analyzer" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/../Criminal Database Analyzer/Criminal Database Processor.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Criminal Database Processor" />
+        <item itemvalue="Python.Canadian Housing Market Explorer" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="76f23c14-955d-4e33-a43a-51adce9be808" name="Changes" comment="" />
+      <created>1782305913822</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782305913822</updated>
+      <workItem from="1782305915049" duration="10258000" />
+    </task>
+    <task id="LOCAL-00001" summary="Initial commit&#10;&#10;- Set up project&#10;- Added datasets&#10;- Started exploratory data analysis">
+      <option name="closed" value="true" />
+      <created>1782311750818</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1782311750818</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Initial commit&#10;&#10;- Set up project&#10;- Added datasets&#10;- Started exploratory data analysis">
+      <option name="closed" value="true" />
+      <created>1782312001019</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1782312001019</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Initial commit&#10;&#10;- Set up project&#10;- Added datasets&#10;- Started exploratory data analysis">
+      <option name="closed" value="true" />
+      <created>1782312107335</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1782312107335</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Remove unused files and clean project structure">
+      <option name="closed" value="true" />
+      <created>1782312445724</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1782312445724</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Removing useless files">
+      <option name="closed" value="true" />
+      <created>1782313282648</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1782313282648</updated>
+    </task>
+    <task id="LOCAL-00006" summary="Removing useless files">
+      <option name="closed" value="true" />
+      <created>1782313286041</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1782313286041</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Removing useless files">
+      <option name="closed" value="true" />
+      <created>1782313286721</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1782313286721</updated>
+    </task>
+    <task id="LOCAL-00008" summary="Removing useless files">
+      <option name="closed" value="true" />
+      <created>1782313287214</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1782313287214</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Initial commit&#10;&#10;- Set up project&#10;- Added datasets&#10;- Started exploratory data analysis" />
+    <MESSAGE value="Removing useless files" />
+    <MESSAGE value="Remove unused files and clean project structure" />
+    <option name="LAST_COMMIT_MESSAGE" value="Remove unused files and clean project structure" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/Housing_Market_Explorer$Criminal_Database_Processor.coverage" NAME="Criminal Database Processor Coverage Results" MODIFIED="1782333172970" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/../Criminal Database Analyzer" />
+    <SUITE FILE_PATH="coverage/Housing_Market_Explorer$Canadian_Housing_Market_Explorer.coverage" NAME="Canadian Housing Market Explorer Coverage Results" MODIFIED="1782308922538" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>

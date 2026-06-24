@@ -1,7 +1,7 @@
 import numpy
 import pandas as pd
 
-df = pd.read_csv('../criminal_records.csv')
+df = pd.read_csv('criminal_records.csv')
 
 #print(df[df.duplicated(subset="Case_ID", keep='first')])
 #print(df.isna())
